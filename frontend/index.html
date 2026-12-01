@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bellota | Empaques Naturales Sin Microplásticos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ==================== NAVBAR ==================== -->
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="#inicio" class="nav-logo">
+            <span class="logo-acorn">&#127802;</span>
+            <span class="logo-text">Bellota</span>
+        </a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#catalogo">Catálogo</a></li>
+            <li><a href="#componentes">Componentes</a></li>
+            <li><a href="#analizador">Analizador</a></li>
+            <li><a href="#mayoreo">Mayoreo</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="cart-btn" id="cartBtn" aria-label="Carrito">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+                    <line x1="3" y1="6" x2="21" y2="6"/>
+                    <path d="M16 10a4 4 0 01-8 0"/>
+                </svg>
+                <span class="cart-count" id="cartCount">0</span>
+            </button>
+            <a href="login.html" class="btn-nav-login">Acceder</a>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Menú">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- ==================== HERO ==================== -->
+<section id="inicio" class="hero">
+    <div class="hero-bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+    </div>
+    <div class="hero-container">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                La naturaleza ya inventó el empaque perfecto
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">El empaque que</span>
+                <span class="title-accent">Bellota</span>
+                <span class="title-line">diseñó para ti</span>
+            </h1>
+            <p class="hero-desc">
+                La bellota es la caja perfecta de la naturaleza. Protege, contiene y se biodegrada.
+                Nuestros empaques siguen ese mismo principio: 100% naturales, 0% microplásticos.
+            </p>
+            <div class="hero-actions">
+                <a href="#catalogo" class="btn-primary">Explorar Catálogo</a>
+                <a href="#analizador" class="btn-glass">Analizar Exposición</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-pill">
+                    <strong>500+</strong>
+                    <span>Empaques Eco</span>
+                </div>
+                <div class="stat-sep"></div>
+                <div class="stat-pill">
+                    <strong>0%</strong>
+                    <span>Microplásticos</span>
+                </div>
+                <div class="stat-sep"></div>
+                <div class="stat-pill">
+                    <strong>12K+</strong>
+                    <span>Clientes</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <!-- Acorn SVG hero -->
+            <div class="acorn-wrapper">
+                <svg class="acorn-svg" viewBox="0 0 220 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Cap texture stripes -->
+                    <ellipse cx="110" cy="82" rx="72" ry="28" fill="#5D4037" opacity="0.95"/>
+                    <ellipse cx="110" cy="78" rx="68" ry="22" fill="#6D4C41"/>
+                    <line x1="55" y1="68" x2="165" y2="68" stroke="#795548" stroke-width="1.5" opacity="0.4"/>
+                    <line x1="50" y1="74" x2="170" y2="74" stroke="#795548" stroke-width="1.5" opacity="0.4"/>
+                    <line x1="58" y1="80" x2="162" y2="80" stroke="#795548" stroke-width="1.5" opacity="0.4"/>
+                    <!-- Stem -->
+                    <path d="M110 60 Q118 38 125 18" stroke="#4E342E" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+                    <path d="M125 18 Q138 10 145 20" stroke="#4E342E" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                    <!-- Body (acorn) -->
+                    <ellipse cx="110" cy="168" rx="66" ry="84" fill="url(#acornGrad)"/>
+                    <!-- Highlight -->
+                    <ellipse cx="85" cy="135" rx="22" ry="35" fill="rgba(255,255,255,0.18)"/>
+                    <!-- Base shadow -->
+                    <ellipse cx="110" cy="248" rx="50" ry="10" fill="rgba(93,64,55,0.15)"/>
+                    <defs>
+                        <linearGradient id="acornGrad" x1="60" y1="90" x2="175" y2="250" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#D7A86E"/>
+                            <stop offset="50%" stop-color="#C49250"/>
+                            <stop offset="100%" stop-color="#A07040"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+                <!-- Floating glass tags -->
+                <div class="float-tag tag-1">&#127807; Biodegradable</div>
+                <div class="float-tag tag-2">&#128683; Sin Plástico</div>
+                <div class="float-tag tag-3">&#9851; Circular</div>
+            </div>
+        </div>
+    </div>
+    <!-- Scroll indicator -->
+    <div class="scroll-hint">
+        <span>Scroll</span>
+        <div class="scroll-line"></div>
+    </div>
+</section>
+
+<!-- ==================== CATÁLOGO ==================== -->
+<section id="catalogo" class="catalog-section">
+    <div class="section-container">
+        <div class="section-head">
+            <div class="section-label">Catálogo de Empaques</div>
+            <h2>Empaques que <span class="text-accent">inspiran</span></h2>
+            <p>Pasa el cursor sobre cada empaque para ver cómo se arma y desarma.
+               Comprende el diseño antes de pedir.</p>
+        </div>
+
+        <!-- Filter bar -->
+        <div class="filter-bar" id="filterBar">
+            <button class="filter-btn active" data-filter="all">Todos</button>
+            <button class="filter-btn" data-filter="tubos">Tubos</button>
+            <button class="filter-btn" data-filter="cajas">Cajas</button>
+            <button class="filter-btn" data-filter="bolsas">Bolsas</button>
+            <button class="filter-btn" data-filter="sets">Sets</button>
+        </div>
+
+        <!-- Products grid — rendered by catalog.js -->
+        <div class="products-grid" id="productsGrid"></div>
+    </div>
+</section>
+
+<!-- ==================== COMPONENTES / CÁPSULA ==================== -->
+<section id="componentes" class="components-section">
+    <div class="section-container">
+        <div class="components-layout">
+
+            <!-- Left: Eco Capsule visual -->
+            <div class="capsule-column">
+                <div class="capsule-scene">
+                    <div class="eco-capsule">
+                        <div class="capsule-layer layer-glass">
+                            <span class="layer-label">Vidrio</span>
+                        </div>
+                        <div class="capsule-layer layer-bagazo">
+                            <span class="layer-label">Bagazo</span>
+                        </div>
+                        <div class="capsule-layer layer-kraft">
+                            <span class="layer-label">Kraft</span>
+                        </div>
+                        <div class="capsule-layer layer-corn">
+                            <span class="layer-label">Maíz</span>
+                        </div>
+                        <div class="capsule-layer layer-cotton">
+                            <span class="layer-label">Algodón</span>
+                        </div>
+                        <div class="capsule-glow"></div>
+                    </div>
+                    <!-- Floating data tags -->
+                    <div class="data-tag dt-1">
+                        <strong>100%</strong>
+                        <span>Biodegradable</span>
+                    </div>
+                    <div class="data-tag dt-2">
+                        <strong>0 ppm</strong>
+                        <span>Microplásticos</span>
+                    </div>
+                    <div class="data-tag dt-3">
+                        <strong>5</strong>
+                        <span>Materiales</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right: Info blocks -->
+            <div class="components-info">
+                <div class="section-label">Componentes Naturales</div>
+                <h2>Lo que va <span class="text-accent">dentro</span> de cada empaque</h2>
+
+                <div class="info-block">
+                    <span class="info-num">01</span>
+                    <div>
+                        <h3>Materiales Certificados</h3>
+                        <p>Kraft FSC, bagazo de caña, almidón de maíz, vidrio borosilicato y algodón orgánico GOTS.
+                           Sin ningún derivado del petróleo.</p>
+                    </div>
+                </div>
+                <div class="info-block">
+                    <span class="info-num">02</span>
+                    <div>
+                        <h3>Rastreo Sin Microplásticos</h3>
+                        <p>Cada lote es analizado. Los microplásticos se miden en partes por millón (ppm).
+                           Nuestro resultado consistente: <strong>0 ppm detectado</strong>.</p>
+                    </div>
+                </div>
+                <div class="info-block">
+                    <span class="info-num">03</span>
+                    <div>
+                        <h3>Biodegradación Real</h3>
+                        <p>Desde 3 semanas (kraft) hasta 6 meses (film de maíz) en compost doméstico.
+                           No en 450 años como el plástico convencional.</p>
+                    </div>
+                </div>
+
+                <div class="micro-alert">
+                    <div class="alert-icon">&#9888;&#65039;</div>
+                    <div>
+                        <strong>Los microplásticos ya están en tu sangre.</strong>
+                        <p>Estudios de 2023 detectaron microplásticos en el 100% de muestras de sangre humana analizadas
+                           (OMS / Nature Medicine). Los empaques plásticos son la fuente #2 de exposición diaria.</p>
+                        <a href="#analizador" class="link-cta">Calcula tu exposición →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== ANALIZADOR ==================== -->
+<section id="analizador" class="analyzer-section">
+    <div class="section-container">
+        <div class="section-head light">
+            <div class="section-label light">Herramienta de Análisis</div>
+            <h2>Analizador de <span class="text-accent-light">Microplásticos</span></h2>
+            <p>Describe tu negocio o estilo de vida y calculamos tu porcentaje de exposición a microplásticos.
+               Recibe recomendaciones personalizadas.</p>
+        </div>
+
+        <div class="analyzer-layout">
+            <!-- Form -->
+            <div class="analyzer-form-card glass-card">
+                <h3>&#128269; Cuéntanos sobre tu negocio o hogar</h3>
+                <form id="analyzerForm">
+                    <div class="form-group">
+                        <label for="bizType">Tipo de negocio o contexto</label>
+                        <select id="bizType" name="bizType">
+                            <option value="">Selecciona...</option>
+                            <option value="restaurante">Restaurante / Taquería</option>
+                            <option value="cafeteria">Cafetería / Panadería</option>
+                            <option value="retail">Tienda / Retail</option>
+                            <option value="oficina">Oficina / Corporativo</option>
+                            <option value="hogar">Hogar familiar</option>
+                            <option value="mercado">Mercado / Frutería</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Empaques de alimentos que usas</label>
+                        <div class="checkbox-grid" id="packagingCheck">
+                            <label class="check-item"><input type="checkbox" value="unicel" data-score="95"> Unicel (EPS)</label>
+                            <label class="check-item"><input type="checkbox" value="plastico_pet" data-score="75"> Plástico PET</label>
+                            <label class="check-item"><input type="checkbox" value="pvc" data-score="90"> PVC / Film plástico</label>
+                            <label class="check-item"><input type="checkbox" value="nylon" data-score="70"> Bolsas Nylon/LDPE</label>
+                            <label class="check-item"><input type="checkbox" value="desechable_ps" data-score="80"> Cubiertos desechables</label>
+                            <label class="check-item"><input type="checkbox" value="carton_laminado" data-score="35"> Cartón laminado</label>
+                            <label class="check-item"><input type="checkbox" value="carton" data-score="12"> Cartón puro</label>
+                            <label class="check-item"><input type="checkbox" value="kraft" data-score="8"> Papel Kraft</label>
+                            <label class="check-item"><input type="checkbox" value="bagazo" data-score="5"> Bagazo / Pulpa</label>
+                            <label class="check-item"><input type="checkbox" value="vidrio" data-score="2"> Vidrio</label>
+                            <label class="check-item"><input type="checkbox" value="acero" data-score="1"> Acero inox</label>
+                            <label class="check-item"><input type="checkbox" value="bambu" data-score="1"> Bambú</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="waterSource">Fuente principal de agua</label>
+                        <select id="waterSource" name="waterSource">
+                            <option value="garrafa_pet">Garrafón de plástico PET</option>
+                            <option value="botellas_pet">Botellas PET individuales</option>
+                            <option value="filtro">Filtro de carbón activado</option>
+                            <option value="vidrio">Botellas de vidrio</option>
+                            <option value="llave">Agua de la llave</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="bizDesc">Describe brevemente tu negocio (opcional)</label>
+                        <textarea id="bizDesc" name="bizDesc" rows="3"
+                            placeholder="Ej: Taquería con empaques de hule, bolsas de plástico y vasos de unicel..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary full-width" id="analyzeBtn">
+                        &#128202; Calcular Mi Exposición
+                    </button>
+                </form>
+            </div>
+
+            <!-- Results (hidden by default) -->
+            <div class="analyzer-results glass-card" id="analyzerResults" style="display:none">
+                <h3>&#128200; Resultados de Exposición</h3>
+                <div class="exposure-gauge">
+                    <div class="gauge-ring" id="gaugeRing">
+                        <div class="gauge-center">
+                            <span class="gauge-pct" id="gaugePct">0%</span>
+                            <span class="gauge-label">exposición</span>
+                        </div>
+                    </div>
+                    <div class="risk-badge" id="riskBadge"></div>
+                </div>
+
+                <div class="breakdown-list" id="breakdownList"></div>
+
+                <div class="api-data-box" id="apiDataBox" style="display:none">
+                    <div class="api-label">&#127758; Contexto país (REST Countries API)</div>
+                    <div id="apiDataContent"></div>
+                </div>
+
+                <div class="recommendations" id="recommendationsList"></div>
+
+                <div class="result-cta">
+                    <p>&#127807; Reduce tu exposición con empaques Bellota</p>
+                    <a href="#catalogo" class="btn-primary">Ver Catálogo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== MAYOREO ==================== -->
+<section id="mayoreo" class="wholesale-section">
+    <div class="section-container">
+        <div class="wholesale-layout">
+            <div class="wholesale-info">
+                <div class="section-label">Pedidos por Mayoreo</div>
+                <h2>Precios <span class="text-accent">especiales</span> para tu negocio</h2>
+                <p>A partir de 500 unidades, tu descuento sube automáticamente.
+                   Sin intermediarios, directo del fabricante.</p>
+                <div class="tier-cards">
+                    <div class="tier-card">
+                        <div class="tier-qty">100+</div>
+                        <div class="tier-disc">5% desc.</div>
+                        <div class="tier-name">Inicio</div>
+                    </div>
+                    <div class="tier-card featured">
+                        <div class="tier-qty">500+</div>
+                        <div class="tier-disc">15% desc.</div>
+                        <div class="tier-name">Popular</div>
+                    </div>
+                    <div class="tier-card">
+                        <div class="tier-qty">2000+</div>
+                        <div class="tier-disc">25% desc.</div>
+                        <div class="tier-name">Enterprise</div>
+                    </div>
+                </div>
+            </div>
+            <form class="wholesale-form glass-card" id="wholesaleForm">
+                <h3>Solicitar Cotización</h3>
+                <div class="form-group">
+                    <label for="wName">Nombre / Empresa</label>
+                    <input type="text" id="wName" placeholder="Tu empresa">
+                </div>
+                <div class="form-group">
+                    <label for="wEmail">Correo electrónico</label>
+                    <input type="email" id="wEmail" placeholder="correo@empresa.com">
+                </div>
+                <div class="form-group">
+                    <label for="wProduct">Producto de interés</label>
+                    <select id="wProduct">
+                        <option value="">Selecciona producto...</option>
+                        <option value="caja_kraft">Caja Kraft Plegable</option>
+                        <option value="bolsa_kraft">Bolsa Kraft Premium</option>
+                        <option value="film_maiz">Film Compostable Maíz</option>
+                        <option value="contenedor_bagazo">Contenedor Bagazo</option>
+                        <option value="vidrio">Set Vidrio Premium</option>
+                        <option value="cotizacion_general">Cotización general</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="wQty">Cantidad estimada (unidades/mes)</label>
+                    <input type="number" id="wQty" placeholder="Ej: 500" min="100">
+                </div>
+                <button type="submit" class="btn-primary full-width">Solicitar Cotización</button>
+                <p class="form-note">Respuesta en menos de 24 horas hábiles</p>
+            </form>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== ABOUT ==================== -->
+<section id="nosotros" class="about-section">
+    <div class="section-container">
+        <div class="about-grid">
+            <div class="about-card glass-card">
+                <div class="about-num">2019</div>
+                <p>Fundación Bellota</p>
+            </div>
+            <div class="about-card glass-card">
+                <div class="about-num">0%</div>
+                <p>Plástico en nuestros empaques</p>
+            </div>
+            <div class="about-card glass-card featured">
+                <div class="about-num">8M</div>
+                <p>Ton de plástico al océano cada año. No de nosotros.</p>
+            </div>
+            <div class="about-card glass-card">
+                <div class="about-num">60+</div>
+                <p>Aliados certificados</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="footer">
+    <div class="footer-top">
+        <div class="footer-brand">
+            <div class="nav-logo">
+                <span class="logo-acorn">&#127802;</span>
+                <span class="logo-text">Bellota</span>
+            </div>
+            <p>La naturaleza ya diseñó el empaque perfecto. Nosotros lo hacemos accesible.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Productos</h4>
+            <ul>
+                <li><a href="#catalogo">Cajas Kraft</a></li>
+                <li><a href="#catalogo">Film Compostable</a></li>
+                <li><a href="#catalogo">Contenedores Bagazo</a></li>
+                <li><a href="#catalogo">Vidrio Premium</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Herramientas</h4>
+            <ul>
+                <li><a href="#analizador">Analizador Microplásticos</a></li>
+                <li><a href="#componentes">Materiales</a></li>
+                <li><a href="#mayoreo">Cotización Mayoreo</a></li>
+                <li><a href="login.html">Acceso Admin</a></li>
+            </ul>
+        </div>
+        <div class="footer-col">
+            <h4>Empresa</h4>
+            <ul>
+                <li><a href="#nosotros">Quiénes Somos</a></li>
+                <li><a href="#">Certificaciones</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2024 Bellota. Todos los derechos reservados. Hecho con amor por el planeta.</p>
+    </div>
+</footer>
+
+<!-- ==================== CART SIDEBAR ==================== -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+        <h3>&#128722; Tu Carrito</h3>
+        <button class="cart-close" id="cartClose">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+        <div class="cart-empty" id="cartEmpty">
+            <span>&#128722;</span>
+            <p>Tu carrito está vacío</p>
+            <a href="#catalogo" class="btn-primary" id="shopNowBtn">Ver Catálogo</a>
+        </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+        <div class="wholesale-toggle">
+            <label class="toggle-label">
+                <input type="checkbox" id="wholesaleToggle">
+                <span class="toggle-switch"></span>
+                Pedido por Mayoreo
+            </label>
+            <span class="wholesale-info-tip" id="wholesaleTip"></span>
+        </div>
+        <div class="cart-summary">
+            <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="cartSubtotal">$0.00</span>
+            </div>
+            <div class="summary-row discount" id="discountRow" style="display:none">
+                <span>Descuento Mayoreo</span>
+                <span id="discountAmt" style="color:#2D6A4F">-$0.00</span>
+            </div>
+            <div class="summary-row total">
+                <strong>Total</strong>
+                <strong id="cartTotal">$0.00</strong>
+            </div>
+        </div>
+        <button class="btn-primary full-width" id="checkoutBtn">Realizar Pedido</button>
+    </div>
+</aside>
+
+<!-- ==================== PRODUCT MODAL ==================== -->
+<div class="modal-overlay" id="modalOverlay">
+    <div class="modal glass-card" id="productModal">
+        <button class="modal-close" id="modalClose">&times;</button>
+        <div class="modal-header" id="modalHeader"></div>
+        <div class="modal-tabs">
+            <button class="tab-btn active" data-tab="catalogo">Catálogo</button>
+            <button class="tab-btn" data-tab="uso">Modo de Uso</button>
+            <button class="tab-btn" data-tab="eco">Impacto Eco</button>
+        </div>
+        <div class="modal-body">
+            <div class="tab-content active" id="tab-catalogo"></div>
+            <div class="tab-content" id="tab-uso"></div>
+            <div class="tab-content" id="tab-eco"></div>
+        </div>
+        <div class="modal-cart-action" id="modalCartAction"></div>
+    </div>
+</div>
+
+<!-- ==================== TOAST ==================== -->
+<div class="toast" id="toast"></div>
+
+<script src="js/catalog.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/analyzer.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
